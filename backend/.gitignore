@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets — never commit
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Build / misc
+dist/
+coverage/
+.DS_Store
+Thumbs.db

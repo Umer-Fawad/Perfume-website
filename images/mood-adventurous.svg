@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bgm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1410"/>
+      <stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <radialGradient id="halom" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#88b870" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#88b870" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#bgm)"/>
+  <rect width="800" height="900" fill="url(#halom)"/>
+  <circle cx="400" cy="430" r="200" fill="none" stroke="#88b870" stroke-opacity="0.25"/>
+  <circle cx="400" cy="430" r="150" fill="none" stroke="#88b870" stroke-opacity="0.18"/>
+  <text x="400" y="460" font-family="Georgia, serif" font-size="150" fill="#88b870" fill-opacity="0.9" text-anchor="middle">✦</text>
+  <line x1="160" y1="700" x2="640" y2="700" stroke="#88b870" stroke-opacity="0.4"/>
+  <line x1="240" y1="718" x2="560" y2="718" stroke="#88b870" stroke-opacity="0.2"/>
+</svg>

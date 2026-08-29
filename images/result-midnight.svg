@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="bga" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08080f"/>
+      <stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <linearGradient id="goldline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9a8ce0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#9a8ce0" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#9a8ce0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bga)"/>
+  <line x1="150" y1="300" x2="1250" y2="300" stroke="url(#goldline)" stroke-width="1"/>
+  <circle cx="1050" cy="230" r="180" fill="none" stroke="#9a8ce0" stroke-opacity="0.2"/>
+  <circle cx="1050" cy="230" r="120" fill="none" stroke="#9a8ce0" stroke-opacity="0.15"/>
+  <text x="430" y="465" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="4" fill="#F5F1E8" text-anchor="middle">Midnight Explorer</text>
+  <text x="430" y="520" font-family="Georgia, serif" font-size="18" letter-spacing="10" fill="#9a8ce0" fill-opacity="0.8" text-anchor="middle">MAISON AURELIE</text>
+  <line x1="150" y1="590" x2="1250" y2="590" stroke="url(#goldline)" stroke-width="1"/>
+</svg>

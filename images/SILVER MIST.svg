@@ -1,0 +1,42 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1114"/>
+      <stop offset="1" stop-color="#050607"/>
+    </linearGradient>
+    <linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a9aa8"/>
+      <stop offset="1" stop-color="#36404a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#8ab0cc" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8ab0cc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <rect width="900" height="1100" fill="url(#halo)"/>
+  <circle cx="450" cy="470" r="300" fill="none" stroke="#C8D8E8" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="450" cy="470" r="380" fill="none" stroke="#C8D8E8" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="320" y="360" width="260" height="430" rx="26" fill="url(#glass)"/>
+  <rect x="330" y="372" width="240" height="406" rx="18" fill="url(#liq)"/>
+  <rect x="330" y="372" width="240" height="406" rx="18" fill="url(#glass)"/>
+  <path d="M340 360 L360 268 L540 268 L560 360 Z" fill="url(#glass)"/>
+  <rect x="382" y="300" width="136" height="60" rx="8" fill="url(#liq)" fill-opacity="0.85"/>
+  <rect x="390" y="196" width="120" height="76" rx="14" fill="#0b0b0b" stroke="#C8D8E8" stroke-width="2"/>
+  <rect x="398" y="208" width="104" height="12" rx="6" fill="#C8D8E8" fill-opacity="0.8"/>
+  <rect x="350" y="560" width="200" height="150" rx="6" fill="none" stroke="#C8D8E8" stroke-opacity="0.6"/>
+  <line x1="380" y1="590" x2="520" y2="590" stroke="#C8D8E8" stroke-opacity="0.5"/>
+  <text x="450" y="642" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="6" fill="#F5F1E8" text-anchor="middle">SILVER MIST</text>
+  <line x1="380" y1="676" x2="520" y2="676" stroke="#C8D8E8" stroke-opacity="0.5"/>
+  <text x="450" y="698" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="8" fill="#A5A5A5" text-anchor="middle">MAISON AURELIE</text>
+  <rect x="352" y="395" width="26" height="200" rx="13" fill="#ffffff" opacity="0.12" filter="url(#soft)"/>
+  <text x="450" y="988" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="10" fill="#C8A96B" fill-opacity="0.55" text-anchor="middle">E A U  D E  P A R F U M</text>
+</svg>

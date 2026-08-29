@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart | Maison Aurélie</title>
+<meta name="description" content="Your Maison Aurélie cart — review your chosen fragrances, sizes and quantities before checkout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <span class="logo">MAISON&nbsp;<b>AURÉLIE</b></span>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="collection.html">Collection</a></li>
+      <li><a href="discover.html">Discover</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <label for="nav-toggle" class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <a href="cart.html" class="nav-cart" aria-label="Shopping cart">Cart&nbsp;<i>2</i></a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Home</a><span>›</span>Cart</p>
+      <span class="eyebrow">Your Selection</span>
+      <h1>Shopping Cart</h1>
+      <p class="lead">Two compositions, chosen with intention. Review them once more.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:30px">
+    <div class="container">
+      <div class="cart-layout">
+        <div class="cart-list">
+          <div class="cart-item">
+            <img src="images/NOIR 07.svg" alt="NOIR 07 perfume bottle">
+            <div>
+              <h3>NOIR 07</h3>
+              <p class="variant">50 ML · Woody Oriental</p>
+              <span class="unit">$129 each</span>
+            </div>
+            <div class="cart-item-price">
+              <div class="cart-qty">
+                <a href="cart.html" aria-label="Decrease quantity">−</a>
+                <output>1</output>
+                <a href="cart.html" aria-label="Increase quantity">+</a>
+              </div>
+              <span class="price">$129</span><br>
+              <a class="cart-remove" href="cart.html">Remove</a>
+            </div>
+          </div>
+          <div class="cart-item">
+            <img src="images/VELVET OUD.svg" alt="VELVET OUD perfume bottle">
+            <div>
+              <h3>VELVET OUD</h3>
+              <p class="variant">100 ML · Woody Oriental</p>
+              <span class="unit">$218 each</span>
+            </div>
+            <div class="cart-item-price">
+              <div class="cart-qty">
+                <a href="cart.html" aria-label="Decrease quantity">−</a>
+                <output>1</output>
+                <a href="cart.html" aria-label="Increase quantity">+</a>
+              </div>
+              <span class="price">$218</span><br>
+              <a class="cart-remove" href="cart.html">Remove</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="summary">
+          <h3>Order Summary</h3>
+          <div class="summary-row"><span>Subtotal</span><span>$347</span></div>
+          <div class="summary-row"><span>Shipping</span><span>Complimentary</span></div>
+          <div class="summary-row total"><span>Total</span><span class="price">$347</span></div>
+          <a class="btn btn--block" href="contact.html">Proceed to Checkout</a>
+          <p class="shipping-note">Duties included · 30-day returns</p>
+          <a class="continue-link" href="collection.html">← Continue Shopping</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+<section class="section related">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="eyebrow">Almost Yours</span>
+        <h2 class="h2">Complete the Ritual</h2>
+        <hr class="rule">
+      </div>
+      <div class="card-grid">
+        <article class="product-card">
+          <a class="product-media" href="product.html"><span class="product-badge">Best Seller</span><img src="images/OUD ROYALE.svg" alt="OUD ROYALE perfume bottle" loading="lazy"></a>
+          <div class="product-body">
+            <span class="family">Woody Oriental</span>
+            <h3>OUD ROYALE</h3>
+            <p class="product-desc">Regal agarwood and saffron — a crown worn only by night.</p>
+            <div class="product-row"><span class="price">$189</span><a class="btn-more" href="product.html">View Details</a></div>
+          </div>
+        </article>
+        <article class="product-card">
+          <a class="product-media" href="product.html"><img src="images/AMBER VEIL.svg" alt="AMBER VEIL perfume bottle" loading="lazy"></a>
+          <div class="product-body">
+            <span class="family">Oriental</span>
+            <h3>AMBER VEIL</h3>
+            <p class="product-desc">Molten amber draped in silk — warm, radiant, quietly addictive.</p>
+            <div class="product-row"><span class="price">$142</span><a class="btn-more" href="product.html">View Details</a></div>
+          </div>
+        </article>
+        <article class="product-card">
+          <a class="product-media" href="product.html"><img src="images/ECLAT.svg" alt="ÉCLAT perfume bottle" loading="lazy"></a>
+          <div class="product-body">
+            <span class="family">Fresh</span>
+            <h3>ÉCLAT</h3>
+            <p class="product-desc">A burst of morning light — bergamot, citrus and mineral sea air.</p>
+            <div class="product-row"><span class="price">$118</span><a class="btn-more" href="product.html">View Details</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">MAISON&nbsp;<b>AURÉLIE</b></span>
+        <p>A luxury fragrance house crafting scents that mirror identity, memory and mood.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="discover.html">Discover</a></li>
+          <li><a href="journal.html">Journal</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">FAQ</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+          <li><a href="contact.html">Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Maison Aurélie. All rights reserved.</span>
+      <span><a href="about.html">Privacy</a> &nbsp;·&nbsp; <a href="about.html">Terms</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
